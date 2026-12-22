@@ -3,41 +3,33 @@
 #include <string>
 using namespace std;
 
-void submitProblem() {
-    string title, description;
-    int category;
+void viewProblems() {
 
-    cout << "\n===== SUBMIT CAMPUS PROBLEM =====\n";
+    cout << "\n===== REPORTED CAMPUS PROBLEMS =====\n";
 
-    cout << "Enter problem title: ";
-    getline(cin, title);
+    cout << "\nProblem 1\n";
+    cout << "Title: Broken classroom chairs\n";
+    cout << "Category: Classroom Furniture\n";
+    cout << "Status: Pending\n";
 
-    cout << "Enter problem description: ";
-    getline(cin, description);
+    cout << "\nProblem 2\n";
+    cout << "Title: Water shortage in campus\n";
+    cout << "Category: Water Supply\n";
+    cout << "Status: In Progress\n";
 
-    cout << "\nSelect problem category:\n";
-    cout << "1. Electricity\n";
-    cout << "2. Water Supply\n";
-    cout << "3. Classroom Furniture\n";
-    cout << "4. Internet/Network\n";
-    cout << "5. Lab Equipment\n";
-
-    cout << "Enter category number: ";
-    cin >> category;
-
-    cout << "\nProblem submitted successfully!\n";
-    cout << "Title: " << title << endl;
-    cout << "Description: " << description << endl;
-    cout << "Category number: " << category << endl;
+    cout << "\nProblem 3\n";
+    cout << "Title: Internet not working\n";
+    cout << "Category: Internet/Network\n";
+    cout << "Status: Resolved\n";
 }
 
 int main() {
+
     cout << "==================================\n";
     cout << "       AASTU FIXIT SYSTEM\n";
-    cout << " Campus Problem Reporting System\n";
     cout << "==================================\n";
 
-    submitProblem();
+    viewProblems();
 
     return 0;
 }

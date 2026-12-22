@@ -3,7 +3,6 @@
 </h1>
 <div align="center">
   <h2>Group 12</h2>
-  <h2>Project: Campus Problem Reporting and Tracking System</h2>
   <h3>Methodology: Agile Scrum</h3>
 </div>
 ​

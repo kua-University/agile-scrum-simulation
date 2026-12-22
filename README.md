@@ -1,57 +1,87 @@
-# AASTU FixIt
-## Campus Problem Reporting and Tracking System
+**AASTU FixIt
+Campus Problem Reporting and Tracking System
+AASTU FixIt is a web‑based platform designed to help students at Addis Ababa Science and Technology University (AASTU) report and track problems related to campus facilities and services. It improves communication between students and responsible personnel, making issue resolution faster and more transparent.
 
-### 1. Project Overview
+ 1. Project Overview
+Students can report issues such as:
 
-AASTU FixIt is a web-based system designed to help students at Addis Ababa Science and Technology University (AASTU) report and track problems related to campus facilities and services.
+Broken classroom furniture
 
-Students can report issues such as broken classroom furniture, damaged laboratory equipment, water supply problems, and electrical faults. Responsible personnel can manage reports and update their progress.
+Damaged laboratory equipment
 
-### 2. Product Goal
+Water supply problems
 
-To develop a web-based campus problem reporting and tracking system for AASTU that enables students to report campus facility problems, monitor the progress of their reports, and helps responsible personnel manage and resolve reported issues efficiently.
+Electrical faults
 
-### 3. Scrum Team Organization
+Other campus facility issues
 
-**Product Owner (PO)**
-- Abiy Omer
-- GitHub: `abiyomer916-netizen`
-- Responsibilities: Defines the Product Goal, manages the Product Backlog, and prioritizes product features.
+Responsible personnel can manage these reports, update their status, and track progress until resolution.
 
-**Scrum Master (SM)**
-- Anteneh
-- GitHub: `antenehsolomon019-commits`
-- Responsibilities: Facilitates Scrum activities, supports the team, and helps remove obstacles.
+ 2. Product Goal
+To build a web‑based campus problem reporting and tracking system that allows students to report facility problems, monitor progress, and enables responsible personnel to manage and resolve issues efficiently.
 
-**Development Team A**
-- Abiy Omer – Product Owner / Developer
-- Bamlak – Developer (`bamlakhaile1-ship-it`)
+ 3. Scrum Team Organization
+Scrum Team Members
+Role	Name	
+GitHub Username
 
-**Development Team B**
-- Anteneh – Scrum Master / Developer
-- Mebso – Developer (`mebsokiya-dev`)
-- Abdulwedud – Developer (`abdulwedudm`)
+Product Owner	Abiy Omer	
+abiyomer916-netizen
 
-### 4. Main Product Features
+Scrum Master	Anteneh Solomon	
+antenehsolomon019-commits
 
-1. Student problem reporting.
-2. Viewing reported campus problems.
-3. Categorizing problems by type.
-4. Tracking report status.
-5. Managing and updating reported problems.
-6. Dashboard for monitoring reports and statistics.
+Developer (Team A)	Abiy Omer	
+abiyomer916-netizen
 
-### 5. Technologies and Tools
+Developer (Team A)	Beamlak	
+bamlakhaile1-ship-it
 
-- GitHub for source code management.
-- GitHub Issues for user stories and task tracking.
-- GitHub Projects for Sprint management.
-- Git branches and Pull Requests for collaboration.
+Developer (Team B)	Anteneh Solomon	
+antenehsolomon019-commits
 
-### 6. Agile Scrum Methodology
+Developer (Team B)	Bilise	
+mebsokiya-dev
 
-The project follows the Agile Scrum framework. The team organizes its work using a Product Backlog, Sprint planning, GitHub Issues, feature branches, and Pull Requests.
+Developer (Team B)	Adulwudud	
+abdulwedudm
 
-### 7. Project Goal
+ 4. Main Product Features
+Student problem reporting
 
-Our goal is to make campus problem reporting easier, more transparent, and more efficient for the AASTU community.
+Viewing reported campus problems
+
+Categorizing problems by type
+
+Tracking report status
+
+Managing and updating reported problems
+
+Dashboard for monitoring reports and statistics
+
+ 5. Technologies and Tools
+GitHub (source code management)
+
+GitHub Issues (user stories & tasks)
+
+GitHub Projects (Sprint management)
+
+Git branches & Pull Requests (collaboration workflow)
+
+ 6. Agile Scrum Methodology
+The project follows the Agile Scrum framework:
+
+Product Backlog management
+
+Sprint Planning
+
+GitHub Issues for tasks
+
+Feature branches
+
+Pull Requests for code review
+
+Continuous collaboration between PO, SM, and developers
+
+🎯 7. Project Goal
+To make campus problem reporting easier, more transparent, and more efficient for the entire AASTU community.**

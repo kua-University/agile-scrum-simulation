@@ -1,4 +1,11 @@
-AASTU FixIt: Campus Problem Reporting and Tracking System
+<h1 style="font-size: 28px; text-align: center; color: #1e40af;">
+  AASTU FixIt: Campus Problem Reporting and Tracking System
+</h1>
+<div align="center">
+  <h2>Group 12</h2>
+  <h2>Project: Campus Problem Reporting and Tracking System</h2>
+  <h3>Methodology: Agile Scrum</h3>
+</div>
 ​
 1. Project Overview
 ​AASTU FixIt is a centralized, web-based facility management platform developed for Addis Ababa Science and Technology University (AASTU). It bridges the communication gap between students and university maintenance personnel by providing a streamlined, transparent workflow for reporting, tracking, and resolving campus infrastructure issues.

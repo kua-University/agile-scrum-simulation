@@ -30,7 +30,7 @@
 | Product Owner | Abiy Gobeze | @abiyomer916-netizen |https://github.com/kua-University/SEC-Lab.git|
 | Scrum Master | Anteneh Solomon | @antenehsolomon019-commits |https://github.com/kua-University/lab2-Uncovering.git|
 | Developer (Team A) | Abiy | @abiyomer916-netizen |
-| Developer (Team A) | Beamlak | @bamlakhaile1-ship-it |
+| Developer (Team A) | Beamlak | @bamlakhaile1-ship-it |https://github.com/kua-University/My-frist-repo.git
 | Developer (Team B) | Anteneh Solomon | @antenehsolomon019-commits |
 | Developer (Team B) | Bilise | @mebsokiya-dev |
 | Developer (Team B) | Abdulwudud | @abdulwedudm |

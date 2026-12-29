@@ -25,10 +25,10 @@
 ​Analytics Dashboard: Visual summaries and key statistics allow stakeholders to monitor total reports, resolution rates, and common facility bottlenecks.
 
 ​4. Scrum Team Organization
-| Role | Team Member | GitHub Username |
-| :--- | :--- | :--- |
-| Product Owner | Abiy Gobeze | @abiyomer916-netizen |
-| Scrum Master | Anteneh Solomon | @antenehsolomon019-commits |
+| Role | Team Member | GitHub Username | GitHub Lab3 Report Group Member|
+| :--- | :--- | :--- |:---|
+| Product Owner | Abiy Gobeze | @abiyomer916-netizen |https://github.com/kua-University/SEC-Lab.git|
+| Scrum Master | Anteneh Solomon | @antenehsolomon019-commits |https://github.ccom/kua-University/lab2-Uncovering|
 | Developer (Team A) | Abiy | @abiyomer916-netizen |
 | Developer (Team A) | Beamlak | @bamlakhaile1-ship-it |
 | Developer (Team B) | Anteneh Solomon | @antenehsolomon019-commits |

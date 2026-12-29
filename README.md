@@ -32,7 +32,7 @@
 | Developer (Team A) | Abiy | @abiyomer916-netizen |
 | Developer (Team A) | Beamlak | @bamlakhaile1-ship-it |https://github.com/kua-University/My-frist-repo.git
 | Developer (Team B) | Anteneh Solomon | @antenehsolomon019-commits |
-| Developer (Team B) | Bilise | @mebsokiya-dev |
+| Developer (Team B) | Bilise | @mebsokiya-dev | https://github.com/kua-University/individual-assignment.git|
 | Developer (Team B) | Abdulwudud | @abdulwedudm |
 
 
